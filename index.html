@@ -9,6 +9,8 @@
   <meta name="apple-mobile-web-app-title" content="卡路里計算機" />
   <title>智慧卡路里計算機 PWA</title>
   <link rel="manifest" href="./manifest.json" />
+<link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -48,7 +50,7 @@
     <section class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
       <div class="flex justify-between items-center mb-3">
         <h2 class="font-bold text-gray-700 flex items-center gap-1.5">
-          <span>🎯</span> 三餐建議卡路里
+          <span>🎯</span> 減脂建議卡路里
         </h2>
         <span class="text-xs font-medium text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full">
           建議總計：<strong id="targetTotalDisplay">1800</strong> kcal
@@ -180,7 +182,7 @@
     const STORAGE_KEY = "calorie_pwa_data_v1";
     let state = {
       date: new Date().toLocaleDateString("zh-TW"),
-      meals: { breakfast: 500, lunch: 700, dinner: 600 },
+      meals: { breakfast: 400, lunch: 550, dinner: 400 },
       foods: [],
       exercises: []
     };

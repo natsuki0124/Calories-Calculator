@@ -1,5 +1,5 @@
-const CACHE_NAME = "calorie-pwa-v1";
-const ASSETS = ["./", "./index.html", "./manifest.json"];
+const CACHE_NAME = "calorie-pwa-v3";
+const ASSETS = ["./", "./index.html", "./manifest.json", "./icon.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
